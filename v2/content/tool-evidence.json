@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-12-30",
+  "tools": [
+    {
+      "id": "ifast",
+      "productType": "multi-currency-bank",
+      "productTypeLabel": "多币种银行账户",
+      "eligibility": "英国或银行支持的居住地，年满18岁；按银行要求提供有效身份及住址证明，并进行审核。核验当日官网同时提示中国手机号收取短信 OTP 的功能暂不可用，恢复情况以官网公告为准。",
+      "fees": "多币种活期账户无开户及维护费；EUR 的 SEPA 汇出在费用表中为免手续费。其他汇款路径、兑换以及收款/中间行可能产生费用，交易前核对。",
+      "verifiedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "官方多币种账户",
+          "url": "https://www.ifastgb.com/en/deposit/multi-currency-account",
+          "verifiedAt": "2026-12-30",
+          "summary": "多币种活期账户可持有11种受支持货币，支持部分境内外支付渠道。"
+        },
+        {
+          "label": "官方开户条件",
+          "url": "https://www.ifastgb.com/en/service/apply-uk-account",
+          "verifiedAt": "2026-12-30",
+          "summary": "开户页列出年龄、居住地、身份及住址证明要求，审批决定取决于银行审核；暂未明确所有国家与地区的个人可申请资格。"
+        },
+        {
+          "label": "官方个人费率表",
+          "url": "https://www.ifastgb.com/fees",
+          "verifiedAt": "2026-12-30",
+          "summary": "维护费和欧元 SEPA 收发费为零，区别于普通外汇汇款收费；页面同时发布中国手机号 OTP 暂时不可用的服务公告。"
+        }
+      ]
+    },
+    {
+      "id": "lemfi",
+      "productType": "cross-border-remittance",
+      "productTypeLabel": "跨境汇款与电子货币服务",
+      "eligibility": "需年满18岁，居住于服务支持的地区，并提供有效身份证件完成 App 验证。不同币种钱包与全球账户功能依据注册地区和资格开放。",
+      "fees": "部分汇款走廊可能收费，换汇也可能产生汇率成本；以 App 显示的收款金额与确认前报价为准，不保证所有交易零手续费。",
+      "verifiedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "官方注册指引",
+          "url": "https://support.lemfi.com/hc/en-us/articles/41458018877329-How-do-I-sign-up",
+          "verifiedAt": "2026-12-30",
+          "summary": "列出年龄、受支持居住地及 App 身份验证要求。"
+        },
+        {
+          "label": "英国服务条款",
+          "url": "https://www.lemfi.com/en-gb/legal/terms",
+          "verifiedAt": "2026-12-30",
+          "summary": "英国条款说明跨境汇款、货币兑换及部分汇款走廊收费，实际适用费率和汇率可能变化；本次读取官方搜索索引，完整条款以页面为准。"
+        },
+        {
+          "label": "英国全球账户条款",
+          "url": "https://www.lemfi.com/en-gb/legal/multi-currency-account",
+          "verifiedAt": "2026-12-30",
+          "summary": "官方索引将全球账户定义为多币种电子货币账户；钱包功能与用户所在地有关，不将其等同于银行存款。"
+        }
+      ]
+    },
+    {
+      "id": "starryblu",
+      "productType": "multi-currency-payment",
+      "productTypeLabel": "多币种支付账户（待核验）",
+      "eligibility": null,
+      "fees": null,
+      "verifiedAt": null,
+      "evidence": []
+    },
+    {
+      "id": "maya",
+      "productType": "bank-and-wallet",
+      "productTypeLabel": "银行与电子钱包（待核验）",
+      "eligibility": null,
+      "fees": null,
+      "verifiedAt": null,
+      "evidence": []
+    },
+    {
+      "id": "peanut",
+      "productType": "account-service-review",
+      "productTypeLabel": "账户服务（类型待核验）",
+      "eligibility": null,
+      "fees": null,
+      "verifiedAt": null,
+      "evidence": []
+    },
+    {
+      "id": "paypal",
+      "productType": "online-payment",
+      "productTypeLabel": "在线支付服务",
+      "eligibility": "以美国个人账户为例：须是美国或其领地居民，达到18岁或当地法定成年年龄。其他地区依据各自协议；仅持有当地手机号码不代表满足居民资格。",
+      "fees": "美国消费者使用 PayPal 支付商品或服务且不涉及换汇时，PayPal 不收取该笔支付手续费；换汇、部分转账、提款及收款等可能收费，其他地区不套用美国费率。",
+      "verifiedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "美国用户协议",
+          "url": "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+          "verifiedAt": "2026-12-30",
+          "summary": "美国协议限定居住地与年龄，个人账户可用于购物和个人收付款；商用账户要求与个人账户不同。"
+        },
+        {
+          "label": "美国消费者费率表",
+          "url": "https://www.paypal.com/us/digital-wallet/paypal-consumer-fees",
+          "verifiedAt": "2026-12-30",
+          "summary": "美国消费者支付商品与服务且无换汇无需支付 PayPal 该项手续费；货币转换、部分收付款及其他服务另行定价。"
+        }
+      ]
+    },
+    {
+      "id": "biyapay",
+      "productType": "cross-border-funds-platform",
+      "productTypeLabel": "跨境资金服务平台（待核验）",
+      "eligibility": null,
+      "fees": null,
+      "verifiedAt": null,
+      "evidence": []
+    },
+    {
+      "id": "bitget-wallet",
+      "productType": "crypto-wallet",
+      "productTypeLabel": "数字资产钱包（待核验）",
+      "eligibility": null,
+      "fees": null,
+      "verifiedAt": null,
+      "evidence": []
+    },
+    {
+      "id": "bybit",
+      "productType": "crypto-platform-card",
+      "productTypeLabel": "数字资产平台卡片（待核验）",
+      "eligibility": null,
+      "fees": null,
+      "verifiedAt": null,
+      "evidence": []
+    },
+    {
+      "id": "bitget",
+      "productType": "crypto-exchange",
+      "productTypeLabel": "数字资产交易平台",
+      "eligibility": "官方身份认证指引要求年满18岁，并使用受支持居住地对应的有效身份证件核验；受限制地区不能使用相关服务。适用地区及产品权限以当前条款为准。",
+      "fees": "官方标准档现货成交费：Maker 0.1%、Taker 0.1%。等级、交易品种及优惠可能改变实际手续费；提币与其他产品另计。",
+      "verifiedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "官方身份认证指引",
+          "url": "https://www.bitget.com/academy/your-quick-guide-to-kyc-on-bitget",
+          "verifiedAt": "2026-12-30",
+          "summary": "指引列出成年人身份核验及国家/地区限制，不能用来推定个体已通过资格审核。"
+        },
+        {
+          "label": "官方交易费率",
+          "url": "https://www.bitget.com/fee/",
+          "verifiedAt": "2026-12-30",
+          "summary": "官方标准现货档费率，实际成交费受交易类别、等级及折扣影响。"
+        },
+        {
+          "label": "官方现货费率规则",
+          "url": "https://www.bitget.com/support/articles/12560603820584/",
+          "verifiedAt": "2026-12-30",
+          "summary": "现货订单分 Maker 与 Taker，两者标准费率均为0.1%，不同费率档和折扣另有规则。"
+        }
+      ]
+    },
+    {
+      "id": "kraken",
+      "productType": "crypto-exchange",
+      "productTypeLabel": "数字资产交易平台",
+      "eligibility": "年满18岁且居住在 Kraken 支持地区；按要求提交身份及其他材料完成身份核验。产品可用性取决于地区，不保证可参与所有交易类型。",
+      "fees": "Kraken Pro 标准现货 Tier 1：Maker 0.40%、Taker 0.80%。其他资产、交易量档位、折扣交易对、即时买卖及出入金费用不同。此口径不适用于其他平台或所有产品。",
+      "verifiedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "官方注册与验证条件",
+          "url": "https://support.kraken.com/articles/201352206-verification-level-requirements",
+          "verifiedAt": "2026-12-30",
+          "summary": "注册人需年满18岁、居住于受支持地区，并根据身份核验流程提供材料。"
+        },
+        {
+          "label": "Kraken Pro 官方费率表",
+          "url": "https://www.kraken.com/pro/fees",
+          "verifiedAt": "2026-12-30",
+          "summary": "现货基础档 Maker 0.40% 与 Taker 0.80%，不同档位、稳定币交易对和其他产品单独列出。"
+        },
+        {
+          "label": "官方验证说明",
+          "url": "https://support.kraken.com/articles/360001395743-verification-levels-explained",
+          "verifiedAt": "2026-12-30",
+          "summary": "通过相应验证的用户可买卖数字资产、存取资金，个别交易功能须另满足资格。"
+        }
+      ]
+    },
+    {
+      "id": "saily",
+      "productType": "travel-esim",
+      "productTypeLabel": "旅行 eSIM 服务（待核验）",
+      "eligibility": null,
+      "fees": null,
+      "verifiedAt": null,
+      "evidence": []
+    },
+    {
+      "id": "lebara",
+      "productType": "mobile-operator",
+      "productTypeLabel": "移动通信运营商",
+      "eligibility": "英国 SIM-only 业务；eSIM 需要受支持设备。官方 eSIM 帮助索引要求出国前在英国激活，不能由此推断所有国外用户能办理或境外首次激活。",
+      "fees": "英国官方 SIM-only 页面列出约 £5/月起的30天套餐；漫游、国际通话、活动价格、设备支持与具体流量以所选套餐购买页为准。",
+      "verifiedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "英国官方 SIM 套餐",
+          "url": "https://www.lebara.co.uk/en/best-sim-only-deals.html",
+          "verifiedAt": "2026-12-30",
+          "summary": "官方搜索索引列出30天滚动套餐及£5/月起价；本次网页正文依赖 JavaScript，具体下单价与条款未完整实测。"
+        },
+        {
+          "label": "英国官方 eSIM 支持",
+          "url": "https://www.lebara.co.uk/en/help/esim.html",
+          "verifiedAt": "2026-12-30",
+          "summary": "官方搜索索引列出 eSIM 设备支持及出国前英国激活要求；本次网页正文依赖 JavaScript，具体支持型号以实时页面为准。"
+        }
+      ]
+    },
+    {
+      "id": "kitesim",
+      "productType": "mobile-number-service-review",
+      "productTypeLabel": "号码服务（待核验）",
+      "eligibility": null,
+      "fees": null,
+      "verifiedAt": null,
+      "evidence": []
+    },
+    {
+      "id": "dito",
+      "productType": "mobile-operator",
+      "productTypeLabel": "移动通信运营商",
+      "eligibility": "菲律宾 SIM 服务；设备须兼容且按规定登记 SIM。外国游客登记需护照、菲律宾住址证明及返程机票。旅游号码的有效期、漫游及境外短信能力需分别核对。",
+      "fees": "菲律宾新办预付费 eSIM 官方列价为 ₱99，含9GB通用流量，有效期15天；续费、其他套餐、漫游及旅游 SIM 有效期均另定。",
+      "verifiedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "官方 eSIM 常见问题",
+          "url": "https://dito.ph/esim",
+          "verifiedAt": "2026-12-30",
+          "summary": "官方新办预付费 eSIM 价格为₱99，9GB通用流量，套餐15天有效，按设备兼容及登记流程启用。"
+        },
+        {
+          "label": "官方 SIM 登记",
+          "url": "https://dito.ph/sim-registration",
+          "verifiedAt": "2026-12-30",
+          "summary": "预付费和后付费用户（包括外国人）均须登记，旅游访客另需护照、在菲住址证明及返程票。"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "productType": "ai-assistant",
+      "productTypeLabel": "AI 对话助手",
+      "eligibility": "须在 ChatGPT 支持国家或地区使用；达到13岁或所在地区更高法定最低年龄，未满18岁需监护人许可。不同订阅与具体功能可能另有年龄、地区和账号要求。",
+      "fees": "ChatGPT Plus 网页标准订阅标价 US$20/月；本地币种、税费与移动应用商店收费可能不同，API 用量不包含在 Plus 中，具体以付款页面为准。",
+      "verifiedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "OpenAI 官方 Plus 说明",
+          "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+          "verifiedAt": "2026-12-30",
+          "summary": "Plus 是 ChatGPT 的付费方案，官方网页标准标价 US$20/月，API 计费独立。"
+        },
+        {
+          "label": "OpenAI 支持地区",
+          "url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+          "verifiedAt": "2026-12-30",
+          "summary": "官方列出 ChatGPT 网页和移动端支持范围，访问不受支持的地区可能导致账号限制。"
+        },
+        {
+          "label": "OpenAI 使用条款",
+          "url": "https://openai.com/policies/terms-of-use/",
+          "verifiedAt": "2026-12-30",
+          "summary": "最低年龄及未成年人监护人许可依据条款与地区要求。"
+        },
+        {
+          "label": "OpenAI 多币种结算",
+          "url": "https://help.openai.com/en/articles/10421635-multicurrency-billing",
+          "verifiedAt": "2026-12-30",
+          "summary": "网页与 Apple App Store 或 Google Play 的结算渠道和币种可能不同。"
+        }
+      ]
+    },
+    {
+      "id": "stepfun",
+      "productType": "ai-model-api",
+      "productTypeLabel": "AI 模型及 API（待核验）",
+      "eligibility": null,
+      "fees": null,
+      "verifiedAt": null,
+      "evidence": []
+    },
+    {
+      "id": "cloudflare",
+      "productType": "cloud-platform",
+      "productTypeLabel": "云开发及网络服务（待核验）",
+      "eligibility": null,
+      "fees": null,
+      "verifiedAt": null,
+      "evidence": []
+    },
+    {
+      "id": "alist",
+      "productType": "file-management",
+      "productTypeLabel": "文件与对象存储管理（待核验）",
+      "eligibility": null,
+      "fees": null,
+      "verifiedAt": null,
+      "evidence": []
+    },
+    {
+      "id": "3x-ui",
+      "productType": "network-management",
+      "productTypeLabel": "网络服务管理（待核验）",
+      "eligibility": null,
+      "fees": null,
+      "verifiedAt": null,
+      "evidence": []
+    }
+  ]
+}

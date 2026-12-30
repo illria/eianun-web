@@ -42,3 +42,8 @@ next-env.d.ts
 /.wrangler/
 /outputs/
 /work/
+
+# Draft source-import cache and local browser runs
+/v2/.cache/
+/.playwright/
+/test-results/
