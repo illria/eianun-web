@@ -1,7 +1,8 @@
 #!/usr/bin/env node
-import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rename, writeFile, rm } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { randomUUID } from 'node:crypto';
 
 export const X_ID = '1563022081922519042';
 export const X_HANDLE = 'Eianunbits';
@@ -64,7 +65,7 @@ export function parseFx(payload, now=Date.now()) {
       if (!body && !text(a?.title))throw new Error('empty X content');
       const title=text(a?.title)||body.split('\n').find(Boolean)||'';
       const publishedAt=date(a?.created_at || t.created_at || (Number.isFinite(t.created_timestamp)?new Date(t.created_timestamp*1000).toISOString():''),now);
-      items.push(record('x',id,url,title,body,publishedAt,{kind:a?'article':'post',authorId:X_ID,contentCompleteness:a?(articleBlocks?'full':'excerpt'):'post',articleId:a?.id?String(a.id):undefined, updatedAt:a?.modified_at||undefined, image:safeUrl(a?.cover_media?.media_info?.original_img_url,['pbs.twimg.com'])||undefined}));
+      items.push(record('x',id,url,title,body,publishedAt,{kind:a?'article':'post',authorId:X_ID,isReply:!!t.replying_to,contentCompleteness:a?(articleBlocks?'full':'excerpt'):'post',articleId:a?.id?String(a.id):undefined, updatedAt:a?.modified_at||undefined, image:safeUrl(a?.cover_media?.media_info?.original_img_url,['pbs.twimg.com'])||undefined}));
     } catch {invalid++;}
   }
   return {items:dedupe(items),excluded,invalid,cursor:text(payload.cursor?.bottom)};
@@ -194,9 +195,8 @@ async function readExisting(path) {
 }
 async function atomicJSON(path,obj){
   await mkdir(dirname(path),{recursive:true});
-  const temp=path+'.'+process.pid+'.tmp';
-  await writeFile(temp,JSON.stringify(obj,null,2)+'\n',{flag:'wx',mode:0o600});
-  await rename(temp,path);
+  const temp=path+'.'+randomUUID()+'.tmp';
+  try{await writeFile(temp,JSON.stringify(obj,null,2)+'\n',{flag:'wx',mode:0o600});await rename(temp,path);}finally{await rm(temp,{force:true}).catch(()=>{});}
 }
 export async function runImport(options={}){
   const opts={limit:100,xPages:3,timeoutMs:15000,retries:2,now:Date.now(),out:resolve('v2/.cache'),dryRun:false,...options};
@@ -215,17 +215,19 @@ export async function runImport(options={}){
         status[source]={ok:false,error:result.failures.join('; '),cached:old.length,retained:!!providers[source],partialReceived:items.length,partialDraftsOnly:true,...stats};
         return;
       }
-      delete partialProviders[source];
       if(!result.items.length&&old.length)throw new Error('Refusing to replace nonempty snapshot with empty feed');
+      delete partialProviders[source];
       const latest = new Map(old.map(item=>[item.id,item]));
+      let added=0,updated=0,unchanged=0,preserved=0;
       for(const item of result.items){
         const previous=latest.get(item.id);
-        if(previous?.kind==='article'&&(item.kind!=='article'||previous.contentCompleteness==='full'&&item.contentCompleteness!=='full')) continue;
+        if(previous?.kind==='article'&&(item.kind!=='article'||previous.contentCompleteness==='full'&&item.contentCompleteness!=='full')){preserved++;continue;}
+        if(!previous)added++;else if(JSON.stringify(previous)!==JSON.stringify(item))updated++;else unchanged++;
         latest.set(item.id,item);
       }
       providers[source]={fetchedAt:new Date(opts.now).toISOString(),items:dedupe([...latest.values()]).slice(0,1000)};
       const {items,...stats}=result;
-      status[source]={ok:true,received:items.length,cached:providers[source].items.length,...stats};
+      status[source]={ok:true,received:items.length,cached:providers[source].items.length,added,updated,unchanged,preserved,...stats};
     }catch(e){status[source]={ok:false,error:String(e.message||e).slice(0,500),cached:providers[source]?.items?.length||0,retained:!!providers[source]};}
   }));
   const items=dedupe(SOURCES.flatMap(s=>providers[s]?.items||[]));

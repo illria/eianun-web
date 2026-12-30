@@ -1,6 +1,6 @@
 {
   "name": "eianun-web",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "description": "EIANUN 科技碎片 · 跨境生活与实用科技内容中心",
   "type": "module",
@@ -15,6 +15,8 @@
     "preview": "node v2/serve.mjs",
     "test": "node v2/build.mjs && node --test v2/tests/*.test.mjs",
     "import:sources": "node v2/import-sources.mjs",
-    "test:browser": "node v2/tests/browser-smoke.mjs"
+    "test:browser": "node v2/tests/browser-smoke.mjs",
+    "review:sources": "node v2/review-sources.mjs",
+    "review:summary": "node v2/collection-summary.mjs"
   }
 }

@@ -64,6 +64,11 @@
           "kind": "x",
           "url": "https://x.com/Eianunbits/status/2138189622857564519",
           "label": "阅读作者原帖"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2138137330703556981",
+          "label": "阅读作者原帖"
         }
       ],
       "publishedAt": "2026-12-30T08:25:06Z",
@@ -90,9 +95,113 @@
           "kind": "x",
           "url": "https://x.com/Eianunbits/status/2138147486862909520",
           "label": "阅读作者原帖"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2137947389738779107",
+          "label": "阅读作者原帖"
         }
       ],
       "publishedAt": "2026-12-30T05:37:40Z",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [],
+      "status": "published"
+    },
+    {
+      "id": "picoclaw-rss",
+      "slug": "picoclaw-rss",
+      "title": "PicoClaw 与便携设备 RSS 助手",
+      "summary": "作者记录用便携设备运行 Debian、PicoClaw，并尝试 RSS 信息整理及消息推送的技术实践。硬件、模型额度和服务条件需要核实。",
+      "topic": "ai",
+      "tags": [
+        "PicoClaw",
+        "RSS",
+        "Debian",
+        "AI Agent"
+      ],
+      "kind": "note",
+      "sources": [
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2137709303725478311",
+          "label": "阅读作者原帖"
+        }
+      ],
+      "publishedAt": "2026-12-29T00:36:29Z",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [],
+      "status": "published"
+    },
+    {
+      "id": "amd-token-factory",
+      "slug": "amd-token-factory",
+      "title": "AMD Radeon Cloud 模型 API 分享",
+      "summary": "作者分享 Token Factory 及多种模型 API 的资料入口，具体额度和地区适用条件须查看官方现行规则。",
+      "topic": "ai",
+      "tags": [
+        "AMD",
+        "Radeon Cloud",
+        "模型 API"
+      ],
+      "kind": "note",
+      "sources": [
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2137705764559237397",
+          "label": "阅读作者原帖"
+        }
+      ],
+      "publishedAt": "2026-12-29T00:22:25Z",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [],
+      "status": "published"
+    },
+    {
+      "id": "maya-revisit",
+      "slug": "maya-revisit",
+      "title": "Maya 账户功能与使用记录",
+      "summary": "作者复盘 Maya 在支付与跨境资金场景的使用经验，部分功能明确尚待测试。相关规则和可用性请独立核验。",
+      "topic": "accounts",
+      "tags": [
+        "Maya",
+        "菲律宾",
+        "跨境支付"
+      ],
+      "kind": "note",
+      "sources": [
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2137699301530951729",
+          "label": "阅读作者原帖"
+        }
+      ],
+      "publishedAt": "2026-12-28T23:56:44Z",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [
+        "maya"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "gate-card-notes",
+      "slug": "gate-card-notes",
+      "title": "Gate Card 产品功能比较手记",
+      "summary": "作者对不同卡片方案进行了历史比较；不将其个人判断或旧费率作为当下费用与产品建议。",
+      "topic": "payments",
+      "tags": [
+        "Gate Card",
+        "卡片比较",
+        "数字支付"
+      ],
+      "kind": "note",
+      "sources": [
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2137647251862482967",
+          "label": "阅读作者原帖"
+        }
+      ],
+      "publishedAt": "2026-12-28T20:29:55Z",
       "verifiedAt": "2026-12-30",
       "toolIds": [],
       "status": "published"
@@ -121,6 +230,54 @@
         "starryblu",
         "peanut"
       ],
+      "status": "published"
+    },
+    {
+      "id": "apple-gift-card-notes",
+      "slug": "apple-gift-card-notes",
+      "title": "Apple 礼品卡付款方式手记",
+      "summary": "作者记录了官网礼品卡及付款方式的自用经验。购买需核对账号地区、付款资格和礼品卡条款。",
+      "topic": "payments",
+      "tags": [
+        "Apple Gift Card",
+        "Apple Pay",
+        "跨境支付"
+      ],
+      "kind": "note",
+      "sources": [
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2137203246288740394",
+          "label": "阅读作者原帖"
+        }
+      ],
+      "publishedAt": "2026-12-27T15:05:35Z",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [],
+      "status": "published"
+    },
+    {
+      "id": "serv00-notes",
+      "slug": "serv00-notes",
+      "title": "Serv00 与轻量 RSS 服务维护记录",
+      "summary": "作者记录既有服务器用于 RSS 和连接维护的实践，服务政策与当前可用性需独立核对。",
+      "topic": "tech",
+      "tags": [
+        "Serv00",
+        "RSS",
+        "轻量服务器"
+      ],
+      "kind": "note",
+      "sources": [
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2137089315570118656",
+          "label": "阅读作者原帖"
+        }
+      ],
+      "publishedAt": "2026-12-27T07:32:52Z",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [],
       "status": "published"
     },
     {
@@ -624,6 +781,42 @@
       "durationSeconds": 908
     },
     {
+      "id": "residential-ip",
+      "slug": "residential-ip",
+      "title": "住宅 IP 与网络自建技术记录",
+      "summary": "整理作者关于网络服务部署、连接管理与设备配置的技术资料。使用前核对服务条款和当地要求。",
+      "topic": "tech",
+      "tags": [
+        "住宅IP",
+        "网络自建",
+        "服务器"
+      ],
+      "kind": "guide",
+      "sources": [
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=UO3jYWBub7s",
+          "label": "观看作者视频"
+        },
+        {
+          "kind": "blog",
+          "url": "https://eianunbits.blogspot.com/2026/09/ipipipai.html",
+          "label": "阅读原文"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2101653368657858764",
+          "label": "阅读作者原帖"
+        }
+      ],
+      "publishedAt": "2026-09-19T21:19:36.145+08:00",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [],
+      "status": "published",
+      "thumbnailUrl": "https://i.ytimg.com/vi/UO3jYWBub7s/hqdefault.jpg",
+      "durationSeconds": 1718
+    },
+    {
       "id": "maya",
       "slug": "maya",
       "title": "Maya 银行与支付账户教程",
@@ -798,6 +991,76 @@
       "durationSeconds": 837
     },
     {
+      "id": "biyapay-legacy",
+      "slug": "biyapay-legacy",
+      "title": "BiyaPay 早期开通与资金转换教程",
+      "summary": "保留作者早期平台开通和资金转换历史资料，与新版教程分开；旧活动、资格、费率不代表现行条件。",
+      "topic": "payments",
+      "tags": [
+        "BiyaPay",
+        "资金转换",
+        "历史教程"
+      ],
+      "kind": "guide",
+      "sources": [
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=Hjx1cCEu_bE",
+          "label": "观看作者视频"
+        },
+        {
+          "kind": "blog",
+          "url": "https://eianunbits.blogspot.com/2026/07/biyapay-usdt-11-0-u.html",
+          "label": "阅读原文"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2083968562079961287",
+          "label": "阅读作者原帖"
+        }
+      ],
+      "publishedAt": "2026-07-31T02:48:12.565+08:00",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [
+        "biyapay"
+      ],
+      "status": "published",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Hjx1cCEu_bE/hqdefault.jpg",
+      "durationSeconds": 1042
+    },
+    {
+      "id": "supergrok",
+      "slug": "supergrok",
+      "title": "SuperGrok 订阅与 App Store 资料",
+      "summary": "作者记录历史订阅渠道及配置体验，购买前核对当前套餐、账号地区和实际可用性。",
+      "topic": "ai",
+      "tags": [
+        "SuperGrok",
+        "Grok",
+        "AI订阅",
+        "App Store"
+      ],
+      "kind": "guide",
+      "sources": [
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=fZZm5OpPvw8",
+          "label": "观看作者视频"
+        },
+        {
+          "kind": "blog",
+          "url": "https://eianunbits.blogspot.com/2026/07/493supergrokai-grok-45opus-id.html",
+          "label": "阅读原文"
+        }
+      ],
+      "publishedAt": "2026-07-20T17:25:41.810+08:00",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [],
+      "status": "published",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fZZm5OpPvw8/hqdefault.jpg",
+      "durationSeconds": 643
+    },
+    {
       "id": "bybit-card",
       "slug": "bybit-card",
       "title": "Bybit 卡片与支付方式",
@@ -819,6 +1082,11 @@
           "kind": "blog",
           "url": "https://eianunbits.blogspot.com/2026/07/bybit-bybit-0-u.html",
           "label": "阅读原文"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2078013708568293773",
+          "label": "阅读作者原帖"
         }
       ],
       "publishedAt": "2026-07-16T20:34:22.331+08:00",
@@ -829,6 +1097,30 @@
       "status": "published",
       "thumbnailUrl": "https://i.ytimg.com/vi/2Mjxv7fO_PU/hqdefault.jpg",
       "durationSeconds": 1116
+    },
+    {
+      "id": "grok-oauth-notes",
+      "slug": "grok-oauth-notes",
+      "title": "Grok 与 sub2api 接入资料",
+      "summary": "作者公开长文记录了 Grok 和 sub2api 的历史接入方式，须核对官方授权条件、服务条款及当前可用性。",
+      "topic": "ai",
+      "tags": [
+        "Grok",
+        "sub2api",
+        "OAuth"
+      ],
+      "kind": "note",
+      "sources": [
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2075188500681650545",
+          "label": "阅读作者原帖"
+        }
+      ],
+      "publishedAt": "2026-07-09T12:01:08Z",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [],
+      "status": "published"
     },
     {
       "id": "free-ai-api-2",
@@ -885,6 +1177,11 @@
           "kind": "blog",
           "url": "https://eianunbits.blogspot.com/2026/06/2cloudflare.html",
           "label": "阅读原文"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2073540501891166616",
+          "label": "阅读作者原帖"
         }
       ],
       "publishedAt": "2026-06-28T03:35:49.055+08:00",
@@ -895,6 +1192,42 @@
       "status": "published",
       "thumbnailUrl": "https://i.ytimg.com/vi/nwc3NtJCnpk/hqdefault.jpg",
       "durationSeconds": 879
+    },
+    {
+      "id": "lava-card",
+      "slug": "lava-card",
+      "title": "Lava Card 功能与申请资料",
+      "summary": "整理历史卡片功能、支付与身份核验资料。不将旧费用、奖励和资格视为当前承诺。",
+      "topic": "payments",
+      "tags": [
+        "Lava Card",
+        "数字支付",
+        "KYC"
+      ],
+      "kind": "guide",
+      "sources": [
+        {
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=-kwQZshIR54",
+          "label": "观看作者视频"
+        },
+        {
+          "kind": "blog",
+          "url": "https://eianunbits.blogspot.com/2026/06/ulava-card-00-5btc-kyc-visau.html",
+          "label": "阅读原文"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/Eianunbits/status/2069686188244656192",
+          "label": "阅读作者原帖"
+        }
+      ],
+      "publishedAt": "2026-06-24T04:41:29.019+08:00",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [],
+      "status": "published",
+      "thumbnailUrl": "https://i.ytimg.com/vi/-kwQZshIR54/hqdefault.jpg",
+      "durationSeconds": 384
     },
     {
       "id": "stepfun",
@@ -1123,6 +1456,57 @@
       "status": "published"
     },
     {
+      "id": "vps-two-ip",
+      "slug": "vps-two-ip",
+      "title": "VPS 双 IP 与 Cloudflare 技术测试",
+      "summary": "作者记录 VPS、3X-UI 和 Cloudflare 的配置及网络测试，实际环境因设备和服务而异。",
+      "topic": "tech",
+      "tags": [
+        "VPS",
+        "3X-UI",
+        "Cloudflare"
+      ],
+      "kind": "article",
+      "sources": [
+        {
+          "kind": "blog",
+          "url": "https://eianunbits.blogspot.com/2025/12/vps-ip3x-ui-cloudflare.html",
+          "label": "阅读原文"
+        }
+      ],
+      "publishedAt": "2025-12-08T03:44:00.003+08:00",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [
+        "3x-ui",
+        "cloudflare"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "gemini-enterprise",
+      "slug": "gemini-enterprise",
+      "title": "Gemini 3 Pro 企业版历史使用资料",
+      "summary": "保存作者关于 Gemini 企业版的历史教程，当前许可、试用资格及收费须重新核验。",
+      "topic": "ai",
+      "tags": [
+        "Gemini",
+        "企业版",
+        "AI工具"
+      ],
+      "kind": "article",
+      "sources": [
+        {
+          "kind": "blog",
+          "url": "https://eianunbits.blogspot.com/2025/12/gemini-3-pro.html",
+          "label": "阅读原文"
+        }
+      ],
+      "publishedAt": "2025-12-07T14:07:12.338+08:00",
+      "verifiedAt": "2026-12-30",
+      "toolIds": [],
+      "status": "published"
+    },
+    {
       "id": "saily-new",
       "slug": "saily-new",
       "title": "Saily 美国 eSIM 号码新版本教程",
@@ -1193,8 +1577,8 @@
       "verifiedAt": "2026-12-30",
       "status": "verified",
       "contentIds": [
-        "starryblu",
-        "funding-map-note"
+        "funding-map-note",
+        "starryblu"
       ],
       "eligibility": null,
       "fees": null
@@ -1209,7 +1593,8 @@
       "verifiedAt": "2026-12-30",
       "status": "verified",
       "contentIds": [
-        "maya"
+        "maya",
+        "maya-revisit"
       ],
       "eligibility": null,
       "fees": null
@@ -1257,7 +1642,8 @@
       "status": "verified",
       "contentIds": [
         "biyapay-stock",
-        "biyapay"
+        "biyapay",
+        "biyapay-legacy"
       ],
       "eligibility": null,
       "fees": null
@@ -1428,7 +1814,8 @@
       "contentIds": [
         "katabump",
         "serverless-parking",
-        "s3-alist"
+        "s3-alist",
+        "vps-two-ip"
       ],
       "eligibility": null,
       "fees": null
@@ -1458,7 +1845,8 @@
       "verifiedAt": "2026-12-30",
       "status": "verified",
       "contentIds": [
-        "3x-ui"
+        "3x-ui",
+        "vps-two-ip"
       ],
       "eligibility": null,
       "fees": null

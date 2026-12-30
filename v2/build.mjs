@@ -92,6 +92,35 @@ for(const t of catalog.tools){
   assert(dateOk(t.verifiedAt),`${p}: invalid verifiedAt`);
   if(t.status==='verified')assert(t.officialUrl&&t.verifiedAt,`${p}: verified requires officialUrl and verifiedAt`);
 }
+// Evidence is a separate reviewed file; an accessible official homepage alone
+// is not evidence that specific fees or eligibility are current.
+const evidenceCatalog=JSON.parse(await readFile(join(root,'v2/content/tool-evidence.json'),'utf8'));
+assert(evidenceCatalog.version===1,'tool-evidence version must be 1');
+assert(evidenceCatalog.reviewedAt!==null&&dateOk(evidenceCatalog.reviewedAt),'tool-evidence reviewedAt must be a valid date');
+requireArray(evidenceCatalog.tools,'tool-evidence.tools');
+const evidenceIds=unique(evidenceCatalog.tools,'id','tool-evidence.tools');
+for(const t of evidenceCatalog.tools){
+  const p=`tool evidence ${t.id}`;
+  assert(toolIds.has(t.id),`${p}: no matching catalog tool`);
+  assert(slugOk(t.productType),`${p}: invalid productType`);
+  requireText(t,['productTypeLabel'],p);
+  assert(t.eligibility===null||nonempty(t.eligibility),`${p}: invalid eligibility`);
+  assert(t.fees===null||nonempty(t.fees),`${p}: invalid fees`);
+  assert(dateOk(t.verifiedAt),`${p}: invalid verifiedAt`);
+  requireArray(t.evidence,`${p}.evidence`);
+  if(t.eligibility!==null||t.fees!==null)assert(t.evidence.length>0&&t.verifiedAt!==null,`${p}: facts require evidence and date`);
+  if(t.evidence.length)assert(t.verifiedAt!==null,`${p}: evidence requires verifiedAt`);
+  for(const ev of t.evidence){
+    requireText(ev,['label','summary'],`${p}.evidence`);
+    checkUrl(ev.url,`${p}.evidence.url`);
+    assert(ev.verifiedAt!==null&&dateOk(ev.verifiedAt),`${p}: invalid evidence date`);
+  }
+  const target=catalog.tools.find(x=>x.id===t.id);
+  Object.assign(target,{productType:t.productType,productTypeLabel:t.productTypeLabel,evidence:t.evidence,evidenceVerifiedAt:t.verifiedAt});
+  if(t.eligibility!==null&&target.eligibility===null)target.eligibility=t.eligibility;
+  if(t.fees!==null&&target.fees===null)target.fees=t.fees;
+}
+for(const id of toolIds)assert(evidenceIds.has(id),`missing product type classification for tool ${id}`);
 for(const r of catalog.routes){
   const p=`route ${r.slug}`;
   requireText(r,['title','summary'],p);
@@ -137,13 +166,22 @@ try{
     await writeFile(dest,page.html);
     manifest.pages.push({path:page.path,file,title:page.title,description:page.description,noindex:!!page.noindex,canonicalPath:page.canonicalPath||page.path,bytes:Buffer.byteLength(page.html)});
   }
-  const index=[...catalog.contents.map(c=>({kind:c.kind,path:`${basePath}/learn/${c.slug}/`,title:c.title,summary:c.summary,topic:c.topic,tags:c.tags})),...catalog.tools.map(t=>({kind:'tool',path:`${basePath}/tools/${t.slug}/`,title:t.name,summary:t.summary,topic:t.topic,tags:[]})),...catalog.routes.map(r=>({kind:'route',path:`${basePath}/routes/${r.slug}/`,title:r.title,summary:r.summary,topic:null,tags:[]}))];
+  const sourceKinds=ids=>[...new Set(catalog.contents.filter(c=>ids.includes(c.id)).flatMap(c=>c.sources.map(s=>s.kind)))];
+  const index=[...catalog.contents.map(c=>({kind:c.kind,path:`${basePath}/learn/${c.slug}/`,title:c.title,summary:c.summary,topic:c.topic,tags:c.tags,source:sourceKinds([c.id]),status:c.status})),...catalog.tools.map(t=>({kind:'tool',path:`${basePath}/tools/${t.slug}/`,title:t.name,summary:t.summary,topic:t.topic,tags:[],source:sourceKinds([...t.contentIds,...catalog.contents.filter(c=>c.toolIds.includes(t.id)).map(c=>c.id)]),status:t.status})),...catalog.routes.map(r=>({kind:'route',path:`${basePath}/routes/${r.slug}/`,title:r.title,summary:r.summary,topic:null,tags:[],source:sourceKinds(r.steps.flatMap(s=>s.contentIds)),status:'published'}))];
   await writeFile(join(staging,'search-index.json'),JSON.stringify(index));
   await writeFile(join(staging,'manifest.json'),JSON.stringify(manifest,null,2)+'\n');
   await writeFile(join(staging,'.nojekyll'),'');
   if(siteUrl){
     const indexed=pages.filter(p=>!p.noindex);
     await writeFile(join(staging,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexed.map(p=>`<url><loc>${escapeHtml(siteUrl+basePath+p.path)}</loc></url>`).join('\n')}\n</urlset>\n`);
+    const feedItems=[...catalog.contents].sort((a,b)=>(b.publishedAt?Date.parse(b.publishedAt):0)-(a.publishedAt?Date.parse(a.publishedAt):0)).map(c=>{
+      const url=siteUrl+basePath+`/learn/${c.slug}/`;
+      const source=c.sources[0];
+      const publication=c.publishedAt&&dateOk(c.publishedAt)?`<pubDate>${new Date(c.publishedAt).toUTCString()}</pubDate>`:'';
+      return `<item><title>${escapeHtml(c.title)}</title><link>${escapeHtml(url)}</link><guid isPermaLink="true">${escapeHtml(url)}</guid><description>${escapeHtml(c.summary)}</description>${publication}<atom:link href="${escapeHtml(source.url)}" rel="related" title="${escapeHtml(source.label)}"/></item>`;
+    }).join('\n');
+    const feedUrl=siteUrl+basePath+'/feed.xml';
+    await writeFile(join(staging,'feed.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${escapeHtml(catalog.site.name)}</title><link>${escapeHtml(siteUrl+basePath+'/')}</link><description>${escapeHtml(catalog.site.description)}</description><language>zh-CN</language><atom:link href="${escapeHtml(feedUrl)}" rel="self" type="application/rss+xml"/>\n${feedItems}\n</channel></rss>\n`);
     await writeFile(join(staging,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${siteUrl+basePath}/sitemap.xml\n`);
   }else{
     await writeFile(join(staging,'robots.txt'),'User-agent: *\nAllow: /\n');
